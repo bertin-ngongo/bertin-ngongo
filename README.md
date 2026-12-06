@@ -19,6 +19,6 @@ I build web platforms and SaaS products end to end, from database design and RES
 ### 📫 Work with me
 
 Open to freelance and remote missions.  
-🌐 [bngongo.com](https://bngongo.com) · 💼 [LinkedIn](LIEN_LINKEDIN)
+🌐 [bngongo.com](https://bngongo.com) · 💼 [LinkedIn](www.linkedin.com/in/bertin-ngongo-96999b20a)
 
 🇫🇷 Je travaille en français et en anglais.
