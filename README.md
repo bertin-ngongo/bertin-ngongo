@@ -8,7 +8,7 @@ I build web platforms and SaaS products end to end, from database design and RES
 
 - **[DaniaSoft](https://daniasoft.cd)**: multi-tenant school management SaaS, in production.
 - **[Facquo](https://facquo.daniasoft.cd)**: multi-tenant PME & Freelance management SaaS, in production.
-- **[POM(https://pom-rdc.org)**: site wep with backoffice, in production.
+- **[POM](https://pom-rdc.org)**: site wep with backoffice, in production.
 
 ### 🛠️ Tech stack
 
