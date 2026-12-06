@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Bertin Ngongo 👋
 
-<!--
-**bertin-ngongo/bertin-ngongo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Full-stack developer · Founder of [BE Technology](https://be-technology.net)** · Lubumbashi, DR Congo
 
-Here are some ideas to get you started:
+I build web platforms and SaaS products end to end, from database design and REST APIs to fast, clean interfaces. 7+ years shipping real products for schools, businesses and organizations.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured work
+
+- **[DaniaSoft](https://daniasoft.cd)**: multi-tenant school management SaaS, in production.
+- **[Facquo](https://facquo.daniasoft.cd)**: multi-tenant PME & Freelance management SaaS, in production.
+- **[POM(https://pom-rdc.org)**: site wep with backoffice, in production.
+
+### 🛠️ Tech stack
+
+**Frontend:** React · Next.js · Vue · Angular · TypeScript  
+**Backend:** NestJS · Node.js · PHP · REST APIs  
+**Product:** Multi-tenant SaaS architecture · Auth & roles · Deployment
+
+### 📫 Work with me
+
+Open to freelance and remote missions.  
+🌐 [bngongo.com](https://bngongo.com) · 💼 [LinkedIn](LIEN_LINKEDIN)
+
+🇫🇷 Je travaille en français et en anglais.
